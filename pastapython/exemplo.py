@@ -18,7 +18,7 @@ pyautogui.press("enter")
 time.sleep(3)
 
 # Digitar termo pesquisado
-pyautogui.write("Clima hoje em maceió")
+pyautogui.write("Clima hoje na minha cidade")
 pyautogui.press("enter")
 
 # PASSO 3 - Clicar no campo de pesquisa da Wikipedia
